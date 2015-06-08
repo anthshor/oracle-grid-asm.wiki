@@ -1,4 +1,8 @@
 ##Manual Install Steps
+Clone the project, navigate to Stage1
+```
+vagrant up
+```
 Connect to the VM
 ```
 vagrant ssh
